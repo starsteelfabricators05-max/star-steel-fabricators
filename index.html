@@ -3,7 +3,73 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MS Star Steel Fabricators (Star Steel Fabricators) — Bareilly manufacturer of MS & SS (304/202) designer gates, CNC laser-cut panels, railings, warehouse & tin sheds, school furniture, OT scrub stations & stretchers." />
   <title>MS Star Steel Fabricators — Bareilly Manufacturer</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "MS Star Steel Fabricators",
+    "alternateName": "Star Steel Fabricators",
+    "url": "https://starsteelfabricators05-max.github.io/star-steel-fabricators/",
+    "telephone": "+91-8077247727",
+    "email": "starsteelfabricators05@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Road No. 5, Partapur Chaudhary, Izzat Nagar",
+      "addressLocality": "Bareilly",
+      "addressRegion": "UP",
+      "postalCode": "243122",
+      "addressCountry": "IN"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Bareilly" },
+      { "@type": "City", "name": "Budaun" },
+      { "@type": "City", "name": "Pilibhit" }
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Saturday", "Sunday"],
+        "opens": "09:00",
+        "closes": "20:00"
+      }
+    ],
+    "sameAs": [
+      "https://www.youtube.com/@StarSteelFabricators",
+      "https://www.facebook.com/share/1ALFCvcayi/",
+      "https://github.com/starsteelfabricators05-max/star-steel-fabricators"
+    ],
+    "department": [
+      {
+        "@type": "LocalBusiness",
+        "name": "Star Steel Fabricators Bareilly (Karmchari Nagar)",
+        "telephone": "+91-8077247727",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Karmchari Nagar",
+          "addressLocality": "Bareilly",
+          "addressRegion": "UP",
+          "postalCode": "243502",
+          "addressCountry": "IN"
+        }
+      },
+      {
+        "@type": "LocalBusiness",
+        "name": "Star Steel Fabricators (Partapur Chaudhary Branch)",
+        "telephone": "+91-7017001518",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Road No. 5, Partapur Chaudhary, Izzat Nagar",
+          "addressLocality": "Bareilly",
+          "addressRegion": "UP",
+          "postalCode": "243122",
+          "addressCountry": "IN"
+        }
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #0b1120;
@@ -62,6 +128,8 @@
       color: #fff;
       background: var(--accent-dark);
       font-size: 0.92rem;
+      border: none;
+      cursor: pointer;
     }
     .btn.wa { background: var(--green); }
     .btn.sec { background: #334155; }
@@ -116,6 +184,27 @@
       border-radius: 8px;
       font-size: 0.92rem;
     }
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .filter-btn {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card-2);
+      color: var(--text);
+      font-size: 0.86rem;
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: var(--accent);
+      color: #0b1120;
+      font-weight: 700;
+      border-color: var(--accent);
+    }
     .gallery {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
@@ -128,6 +217,55 @@
       border-radius: 8px;
       border: 1px solid var(--border);
       background: #090d16;
+      cursor: pointer;
+    }
+    .video-box {
+      margin-top: 16px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .video-box video {
+      width: 100%;
+      max-height: 420px;
+      border-radius: 8px;
+      background: #000;
+    }
+    .quote-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .quote-box input, .quote-box select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card-2);
+      color: var(--text);
+      font-size: 0.93rem;
+    }
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.88);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 95vw;
+      max-height: 88vh;
+      border-radius: 10px;
+      border: 2px solid var(--accent);
     }
     footer {
       margin-top: 38px;
@@ -146,6 +284,7 @@
     <p class="sub">Proprietor: Mohd Kamar | Manufacturer • 15+ वर्षों का अनुभव • MS &amp; SS (304 / 202) Fabrication</p>
     <div class="badge-row">
       <span class="badge">GSTIN: 09DFOPK4328M1ZS (Regular)</span>
+      <span class="badge">Udyam Registered Enterprise</span>
       <span class="badge">Bareilly Sector-8</span>
       <span class="badge">Service Area: ~100 km Around Bareilly</span>
     </div>
@@ -157,6 +296,28 @@
   </header>
 
   <main class="container">
+    <h2>दोनों शाखाएं व संपर्क</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>कर्मचारी नगर शाखा (Primary)</h3>
+        <p>पता: Karmchari Nagar, Bareilly, UP 243502</p>
+        <p>फ़ोन: 8077247727 (शुक्रवार बंद)</p>
+        <div class="cta-row" style="justify-content:flex-start;">
+          <a class="btn" href="tel:8077247727">कॉल करें</a>
+          <a class="btn sec" href="https://maps.google.com/maps?cid=7404588283459351879" target="_blank" rel="noopener">मैप दिशा</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>प्रतापपुर चौधरी शाखा (GST Billing)</h3>
+        <p>पता: Road No. 5, Partapur Chaudhary, Izzat Nagar, Bareilly, UP 243122</p>
+        <p>संचालन: Mohammad Shadab Raza | फ़ोन: 7017001518</p>
+        <div class="cta-row" style="justify-content:flex-start;">
+          <a class="btn" href="tel:7017001518">कॉल करें</a>
+          <a class="btn sec" href="https://maps.google.com/maps?cid=15643977908947847123" target="_blank" rel="noopener">मैप दिशा</a>
+        </div>
+      </div>
+    </div>
+
     <h2>व्यापार व GST विवरण</h2>
     <table class="info-table">
       <tr><th>फ़र्म / ट्रेड नाम</th><td>MS Star Steel Fabricators (Star Steel Fabricators)</td></tr>
@@ -167,10 +328,11 @@
       <tr><th>शाखा संचालन</th><td>Partapur Chaudhary Branch: Mohammad Shadab Raza</td></tr>
       <tr><th>संपर्क नंबर</th><td>8077247727 (Primary) / 7017001518 (Secondary)</td></tr>
       <tr><th>साप्ताहिक अवकाश</th><td>शुक्रवार (Friday Closed)</td></tr>
-      <tr><th>सेवा क्षेत्र</th><td>बरेली व आसपास ~100 km दायरा (Billing: Sq. Ft. / Weight Kg / Per Unit)</td></tr>
+      <tr><th>सेवा क्षेत्र व बिलिंग</th><td>बरेली व आसपास ~100 km दायरा (Sq. Ft. / Weight Kg / Per Unit)</td></tr>
+      <tr><th>भुगतान चरण</th><td>50% मटेरियल डिलीवरी पर, 30% मध्य कार्य पर, 20% हैंडओवर पर</td></tr>
     </table>
 
-    <h2>उत्पाद व सेवाएं</h2>
+    <h2>उत्पाद, सेवाएं व मटेरियल मार्गदर्शन</h2>
     <div class="grid">
       <div class="card">
         <h3>गेट, रेलिंग व ग्रिल</h3>
@@ -192,7 +354,7 @@
       <div class="card">
         <h3>शेड व इंडस्ट्रियल वर्क</h3>
         <ul>
-          <li>टिन / प्रोफ़ाइल रूफ़िंग शेड</li>
+          <li>टिन / प्रोफ़ाइल रूफ़िंग शेड (Monoslope &amp; Truss)</li>
           <li>इंसुलेटेड रूफ़िंग शीट शेड</li>
           <li>वेयरहाउस, जिम व कमर्शियल शेड</li>
           <li>इमरजेंसी एग्ज़िट रैंप</li>
@@ -209,49 +371,141 @@
       </div>
     </div>
 
+    <h2>त्वरित WhatsApp कोटेशन</h2>
+    <form class="quote-box" onsubmit="sendQuote(event)">
+      <input type="text" id="qName" placeholder="आपका नाम" required />
+      <input type="text" id="qArea" placeholder="इलाका (जैसे बरेली / इज़्ज़त नगर)" required />
+      <select id="qWork">
+        <option value="CNC मेन गेट / वुड फिनिश गेट">CNC मेन गेट / वुड फिनिश गेट</option>
+        <option value="SS / CNC रेलिंग व बालकनी">SS / CNC रेलिंग व बालकनी</option>
+        <option value="वेयरहाउस / टिन / इंसुलेटेड शेड">वेयरहाउस / टिन / इंसुलेटेड शेड</option>
+        <option value="स्कूल फ़र्नीचर / OT स्क्रब स्टेशन / स्ट्रेचर">स्कूल फ़र्नीचर / OT स्क्रब स्टेशन / स्ट्रेचर</option>
+      </select>
+      <button class="btn wa" type="submit">WhatsApp पर कोटेशन मांगें</button>
+    </form>
+
     <h2>सोशल मीडिया व संपर्क लिंक</h2>
     <div class="social-links">
       <a href="https://wa.me/918077247727" target="_blank" rel="noopener">WhatsApp Business</a>
       <a href="https://www.youtube.com/@StarSteelFabricators" target="_blank" rel="noopener">YouTube Channel</a>
-      <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram Reels</a>
-      <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook Page</a>
+      <a href="https://www.facebook.com/share/1ALFCvcayi/" target="_blank" rel="noopener">Facebook Business Page</a>
       <a href="https://www.google.com/maps/search/?api=1&amp;query=Star+Steel+Fabricators+Bareilly" target="_blank" rel="noopener">Google Maps Location</a>
       <a href="https://github.com/starsteelfabricators05-max/star-steel-fabricators" target="_blank" rel="noopener">GitHub Repository</a>
     </div>
 
-    <h2>गैलरी (लाइव वर्क फ़ोटो)</h2>
+    <h2>गैलरी (लाइव वर्क फ़ोटो व वीडियो)</h2>
+    <div class="filter-row">
+      <button class="filter-btn active" onclick="filterGallery('all', this)">सभी</button>
+      <button class="filter-btn" onclick="filterGallery('gate', this)">गेट व डोर</button>
+      <button class="filter-btn" onclick="filterGallery('railing', this)">रेलिंग</button>
+      <button class="filter-btn" onclick="filterGallery('shed', this)">शेड व स्ट्रक्चर</button>
+    </div>
     <div class="gallery" id="gallery"></div>
+
+    <div class="video-box">
+      <video controls preload="metadata">
+        <source src="17802.mp4" type="video/mp4" />
+        आपका ब्राउज़र वीडियो प्ले नहीं कर पा रहा है।
+      </video>
+    </div>
   </main>
+
+  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
+    <img id="lightboxImg" src="" alt="Preview" />
+  </div>
 
   <footer>
     <p><strong>MS Star Steel Fabricators</strong> | GSTIN: 09DFOPK4328M1ZS | 8077247727 / 7017001518 | Bareilly, UP</p>
   </footer>
 
   <script>
-    const files = [
-      "1791028270550.png", "1791029585452.png", "1797094318016.png",
-      "FB_IMG_1790491363455.jpg", "FB_IMG_1790492119206.jpg", "FB_IMG_1790519032332.jpg",
-      "FB_IMG_1790659040779.jpg", "FB_IMG_1790659663029.jpg", "FB_IMG_1790693290913.jpg",
-      "FB_IMG_1790695030936.jpg", "FB_IMG_1790695140162.jpg", "FB_IMG_1790699719778.jpg",
-      "FB_IMG_1790699724945.jpg", "FB_IMG_1790699731274.jpg", "FB_IMG_1790699736433.jpg",
-      "FB_IMG_1790727846687.jpg", "FB_IMG_1790727853458.jpg", "FB_IMG_1790727865972.jpg",
-      "FB_IMG_1790882311490.jpg", "FB_IMG_1790952315360.jpg", "FB_IMG_1790957344456.jpg",
-      "FB_IMG_1791096799926.jpg", "FB_IMG_1791096804731.jpg", "FB_IMG_1791127973157.jpg",
-      "FB_IMG_1791128235207.jpg", "FB_IMG_1791128255510.jpg", "FB_IMG_1791128456656.jpg",
-      "FB_IMG_1791128640738.jpg", "FB_IMG_1791128651481.jpg", "FB_IMG_1791128657094.jpg",
-      "FB_IMG_1791128661842.jpg", "FB_IMG_1791170230566.jpg", "FB_IMG_1791170241070.jpg",
-      "FB_IMG_1791170285491.jpg", "FB_IMG_1791171477187.jpg", "FB_IMG_1791171616340.jpg",
-      "FB_IMG_1791171748287.jpg", "FB_IMG_1791171855910.jpg"
+    const mediaItems = [
+      { file: "17815.png", cat: "railing", alt: "SS CNC Balcony Railing" },
+      { file: "17811.png", cat: "railing", alt: "CNC Staircase Railing" },
+      { file: "17812.png", cat: "railing", alt: "Modern Balcony Railing" },
+      { file: "17718.jpg", cat: "shed", alt: "Roof Shed & Wall Framing" },
+      { file: "17717.jpg", cat: "shed", alt: "Steel Structure Room & Shed" },
+      { file: "17524.png", cat: "shed", alt: "25x80 Industrial Warehouse Shed" },
+      { file: "17442.jpg", cat: "railing", alt: "Stainless Steel Stair Railing" },
+      { file: "17435.jpg", cat: "gate", alt: "Designer Main Gate & Door" },
+      { file: "16367.jpg", cat: "gate", alt: "CNC Steel & Wood Entry Door" },
+      { file: "1791028270550.png", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "1791029585452.png", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "1797094318016.png", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790491363455.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790492119206.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790519032332.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790659040779.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790659663029.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790693290913.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790695030936.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790695140162.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790699719778.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790699724945.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790699731274.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790699736433.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790727846687.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790727853458.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790727865972.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790882311490.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790952315360.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1790957344456.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791096799926.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791096804731.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791127973157.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791128235207.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791128255510.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791128456656.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791128640738.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791128651481.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791128657094.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791128661842.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791170230566.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791170241070.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791170285491.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791171477187.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791171616340.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791171748287.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" },
+      { file: "FB_IMG_1791171855910.jpg", cat: "all", alt: "MS Star Steel Fabricators Work" }
     ];
+
     const gallery = document.getElementById("gallery");
-    files.forEach((name) => {
-      const img = document.createElement("img");
-      img.src = name;
-      img.alt = "MS Star Steel Fabricators Work";
-      img.loading = "lazy";
-      img.onerror = () => img.remove();
-      gallery.appendChild(img);
-    });
+    function renderGallery(category) {
+      gallery.innerHTML = "";
+      mediaItems
+        .filter((item) => category === "all" || item.cat === category)
+        .forEach((item) => {
+          const img = document.createElement("img");
+          img.src = item.file;
+          img.alt = item.alt;
+          img.loading = "lazy";
+          img.onclick = () => {
+            document.getElementById("lightboxImg").src = item.file;
+            document.getElementById("lightbox").classList.add("open");
+          };
+          img.onerror = () => img.remove();
+          gallery.appendChild(img);
+        });
+    }
+
+    function filterGallery(category, btn) {
+      document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderGallery(category);
+    }
+
+    function sendQuote(e) {
+      e.preventDefault();
+      const name = document.getElementById("qName").value.trim();
+      const area = document.getElementById("qArea").value.trim();
+      const work = document.getElementById("qWork").value;
+      const text = encodeURIComponent(
+        `नमस्ते MS Star Steel Fabricators, मेरा नाम ${name} है (${area})। मुझे ${work} का कोटेशन चाहिए।`
+      );
+      window.open(`https://wa.me/918077247727?text=${text}`, "_blank", "noopener");
+    }
+
+    renderGallery("all");
   </script>
 </body>
 </html>
